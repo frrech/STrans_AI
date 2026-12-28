@@ -1,6 +1,8 @@
 # STrans_AI
 
-STrans_AI is an npm-workspaces monorepo containing the route-pricing backend and web frontend.
+STrans_AI is an npm-workspaces monorepo containing the route-pricing backend and web frontend. The project uses a DQN to calculate route prices.
+Developed by por: Francisco Rech e Eduardo Vigil
+Main libraries used: Express.js, TensorFlow, Vite, React
 
 ## Requirements
 
