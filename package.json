@@ -1,0 +1,19 @@
+{
+  "name": "strans-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend/strans-frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace strans-frontend",
+    "dev:backend": "npm run start --workspace strans_ai",
+    "build": "npm run build --workspace strans-frontend",
+    "lint": "npm run lint --workspace strans-frontend",
+    "test": "npm run test --workspace strans_ai -- --run",
+    "start": "npm run start --workspace strans_ai",
+    "train": "npm run train --workspace strans_ai"
+  }
+}
